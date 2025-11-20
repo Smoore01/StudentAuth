@@ -16,7 +16,7 @@ app.use(express.json())
   app.use('/api/v1', task)
   app.use('/api/v1/student', authToken, StudentRouter)
   app.get("/", (req, res)=>{
-    res.status(200).json({success:true, message:"server is live"})
+    res.status(200).json({success:true, message:"server is live now"})
 })
 app.use(notfound)
 
